@@ -69,7 +69,7 @@ for (const source of files) {
 
 	console.log("setting up directories at:", dir, "copying file at:", dest, "from source:", relSrc);
 	
-	if (existsSync(dest)) {
+	if (Deno.args[1] !== "-f" && existsSync(dest)) {
 		console.warn("file", dest, "already exists.")
 		continue
 	}
