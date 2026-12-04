@@ -5,6 +5,7 @@
 		"dom.can":"dom/canvas.ts",
 		"data.json":"data/json/utils.ts",
 		"data.json.valid":"data/json/validator.ts",
+		"data.json.down":"data/json/download.ts",
 		"data.arrayft":"data/arrayFromTo.ts",
 		"data.arrand":"data/arrayRandom.ts",
 		"data.hfunc":"data/high-order-functions.ts",
